@@ -29,6 +29,10 @@ body {
     width: 30%;
 }
 
+.content a {
+    color: #c084fc;
+}
+
 img {
     width: 100%;
     object-fit: cover;
