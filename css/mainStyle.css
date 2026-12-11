@@ -3,7 +3,8 @@ body {
 }
 
 .content {
-    max-width: 15%;
+    width: 15%;
+    min-width: min(320px, 90%);
     margin: auto;
     text-align: center;
 }
